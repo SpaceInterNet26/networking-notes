@@ -1,3 +1,7 @@
+# Network foundations
+
+## Local and wide area networks
+
 network consists of nodes, links and data sharing.
 importance: resource sharing, communication, data access, collaboration.
 
@@ -19,7 +23,8 @@ LAN connects to Internet Service Provider's (ISP) WAN.
 ISP - company providing internet access.
 modem acts as a bridge between LAN and ISP's infrastructure.
 
-OSI Model
+## OSI model
+
 Open System Interconnection model - conceptual framework for standardization of computing system functions.
 1. Physical layer - transmission of raw bitstreams. Deals with physical connection between devices.
 2. Data link layer - node-to-node data transfer. transmission with proper sync, error detection and correction. Switches and Bridges operate here, using MAC (unique identifier for use as a network address) addresses to id network devices.
@@ -37,13 +42,17 @@ FTP (File Transfer Protocol) - file transfers
 SMTP (Simple Mail Transfer Protocol) - email transmission
 DNS (Domain Name System) - resolving domain names to IP addresses. 
 
-TCP/IP Model - condensed version of OSI model.
+## TCP/IP model
+
+The TCP/IP model groups networking into four layers.
 1. Link layer - (Physical and Data link layers of OSI model)
 2. Internet layer -  (Network layer of OSI)
 3. Transport layer - (corresponding to OSI)
 4. Application layer - (Session, Presentation, Application layers)
 
-Transmission - process of sending data signals over a medium.
+## Transmission
+
+Transmission is the process of sending data signals over a medium.
 Types:
 Analog - continuous signals to represent info ( ex.: trad radio broadcasts) 
 Digital - employs discrete signals (bits) to encode data (ex.: pc networks)
@@ -59,7 +68,8 @@ Radio waves - Wi-Fi and cellular networks
 microwaves - satellite communication
 infrared - short-range communications
 
-Network Components:
+## Network components
+
 End Devices - PC, phone, IoT
 Intermediary Devices - Switches, modems, routers
 Network media and software - Cables, protocols, firewalls
@@ -77,7 +87,9 @@ A router examines incoming data packets and forwards them to their destinations,
 
 Switch - connect multiple devices within the same network. uses MAC addresses to forward data only to the intended recipient.
 
-Network protocols - set of rules of how data is formatted, transmitted, received across a network.
+## Network protocols
+
+Network protocols specify how data is formatted, transmitted, and received across a network.
 aspects:
 - Data Segmentation
 -Addressing
@@ -99,7 +111,8 @@ used for external services.
 Dynamic/Private Ports (49152-65535):
 used by client apps to send and receive data from servers.
 
-Dynamic Host Configuration Protocol (DHCP)
+### Dynamic Host Configuration Protocol (DHCP)
+
 network management protocol used to automate the process of configuring devices on IP networks.
 
 DHCP Server - network device that manages IP address allocation.
@@ -112,7 +125,8 @@ How DHCP works:
 4.Acknowledge - serve sends DHCP Acknowledge msg, confirming that client has been assigned the IP address.
 
 
-Network Address Translation (NAT)
+### Network Address Translation (NAT)
+
 allows multiple devices on a private network share a single public IP address.
 Public IP - globally unique
 Private IP - used within LANS.
@@ -123,8 +137,9 @@ Dynamic - assigns public IP from a pool of available addresses to a private IP.
 Port Address Translation (PAT) - multiple private IP's share a single public IP.
 
 
-Domain Name System (DNS)
-provides a domain name for IP address.
+### Domain Name System (DNS)
+
+DNS stores records for domain names. A forward lookup can return the IP address for a name, while a reverse lookup can return a name for an IP address with a corresponding PTR record.
 
 DNS  Hierarchy:
 1. Root Servers
@@ -149,7 +164,9 @@ Step 6: authoritative name server responds with IP address.
 Step 7: recursive server returns IP address to pc.
 
 
-Internet Architecture - describes how data is organized, transmitted and managed across networks.
+## Internet architecture
+
+Internet architecture describes how data is organized, transmitted, and managed across networks.
 
 Peer-to-Peer (P2P) Architecture - each node acts as both a client and a server.
 
@@ -230,7 +247,8 @@ Controller vulnerability
 Complex implementation.
 
 
-Wireless Networks
+## Wireless networks
+
 Communication system, that employs radio waves or other signals allowing devices to connect to the internet, share files and access services. 
 
 Advantages:
@@ -261,13 +279,15 @@ Frequency bands:
 3. Cellular bands - For 4G & 5G. range from lower to mid frequencies.
 
 
-Network Security
+## Network security
+
 CIA triad:
 - Confidentiality - only authorized user can view info.
 - Integrity - info remains accurate and unaltered.
 - Availability - network resources are accessible when needed.
 
-Firewall
+### Firewalls
+
 network security device (software/hardware/both), that monitors incoming and outgoing network traffic.
 
 firewall policies (access control lists) determine whether to allow or block specific traffic.
@@ -289,7 +309,7 @@ inspect actual content of traffic and block malicious requests.
 4. Next-gen firewall (NGFW)
 stateful inspection with advanced features, intrusion detection/prevention and application control combo.
 
-Intrusion Detection and Prevention Systems (IDS/IPS)
+### Intrusion detection and prevention systems (IDS/IPS)
 
 security solutions to monitor and respond to suspicious network or system activity.
 

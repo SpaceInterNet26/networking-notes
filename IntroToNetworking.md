@@ -104,7 +104,7 @@ Client must be informed.
 Two networking models describe communication and data transfer from one host to another.
 ### OSI Model
 reference model that can be used to describe and define the communication between systems. Has 7 layers.
-### TCIP/IP Model
+### TCP/IP Model
 the protocols are responsible for the switching and transferring of data packets on the internet. The internet is entirely based on TCP/IP  protocol family. For example UDP or ICMP belongs to the family.
 ### OSI vs. TCP/IP
 1. TCP/IP
